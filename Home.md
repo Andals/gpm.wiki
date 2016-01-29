@@ -1,4 +1,8 @@
-这个工具用来解决golang中的包的依赖管理问题，参照npm做了个简单的实现，故命名为gpm。
+# 概述
+
+这个工具用来解决golang中的包的依赖管理问题，使用的是go1.5中引入的vendor特性：[govendor](http://tonybai.com/2015/07/31/understand-go15-vendor/)
+
+实现上参照npm做了个简单的实现，故命名为gpm。
 
 [demo项目](https://github.com/Andals/gpm-demo)
 
