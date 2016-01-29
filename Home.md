@@ -1,1 +1,1 @@
-Welcome to the gpm wiki!
+这个工具用来解决golang中的包的依赖管理问题，参照npm做了个简单的实现，故命名为gpm。
