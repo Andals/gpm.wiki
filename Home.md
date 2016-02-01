@@ -8,7 +8,18 @@
 
 # 使用方法
 
-## 安装所需依赖
+## 部署
+
+```
+git@github.com:Andals/gpm.git
+cd gpm
+./deploy/deploy.sh host1 host2 ...
+```
+
+## 项目中使用
+
+### 安装所需依赖
+
 ```
 cd $prjHome
 gem install
