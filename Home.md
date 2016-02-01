@@ -16,11 +16,13 @@ cd gpm
 ./deploy/deploy.sh host1 host2 ...
 ```
 
+这会将andals-gpm安装至目标主机的/usr/local/bin下
+
 ## 项目中使用
 
 ### 安装所需依赖
 
 ```
 cd $prjHome
-gem install
+andals-gem install
 ```
