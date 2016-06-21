@@ -24,5 +24,5 @@ cd gpm
 
 ```
 cd $prjHome
-andals-gem install
+andals-gpm install
 ```
